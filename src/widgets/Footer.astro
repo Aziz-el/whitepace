@@ -1,0 +1,61 @@
+---
+import Button from "../shared/UI/Button.astro"
+---
+
+
+<footer>
+    <div class="w-full px-55 pt-35 bg-(--darkBlue) text-white text-[18px] flex flex-col ">
+        <div class="flex justify-between">
+            <div class="">
+                <img src="/Logo.svg" alt="">
+                <p class="max-w-[240px] mt-3">whitepace was created for the new ways we live and work. We make a better workspace around the world</p>
+            </div>
+            <div class="flex flex-col gap-[15px]">
+                <h4 class="font-bold">Product</h4>
+                <a href="">Overview</a>
+                <a href="">Pricing</a>
+                <a href="">Customer stories</a>
+            </div>
+
+            <div class="flex flex-col gap-[15px]">
+                <h4 class="font-bold">Resources</h4>
+                <a href="">Blog</a>
+                <a href="">Guides & tutorials</a>
+                <a href="">Help center</a>
+            </div>
+
+            <div class="flex flex-col gap-[15px]">
+                <h4 class="font-bold">Company</h4>
+                <a href="">About us</a>
+                <a href="">Careers</a>
+                <a href="">Media kit</a>
+            </div>
+
+            <div class="flex flex-col gap-[23px]">
+                <h3 class="font-bold  text-[28px]">Try It Today</h3>
+                <p class="max-w-[259px]">Get started for free.Add your whole team as your needs grow</p>
+                <Button color="main" size="w-[186px] h-[60px] ">Start today <img src="/public/arrowRight.svg" alt=""></Button>
+            </div>
+        </div>
+        <hr class="mt-16 text-[#2E4E73]">
+        <div class="w-full flex justify-between py-6">
+            <div class="flex gap-15">
+                <span class="flex items-center gap-3">
+                    <img src="/world.svg" alt="">
+                    English
+                    <img src="/arrowDown.svg" alt="">
+                </span>
+                <span>Terms & privacy</span>
+                <span>Security</span>
+                <span>Status</span>
+                <span>©2021 Whitepace LLC.</span>
+            </div>
+
+            <div class="flex gap-6 w-[126px]">
+                <img src="/Facebook.svg" alt="">
+                <img src="/Twitter.svg" alt="">
+                <img src="/Linkedin.svg" alt="">
+            </div>
+        </div>
+    </div>
+</footer>

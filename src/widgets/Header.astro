@@ -1,0 +1,32 @@
+---
+import Button from "../shared/UI/Button.astro"
+
+const links = [
+    {link:"Products",href:"/Products"},
+    {link:"Solutions",href:"/Solutions"},
+    {link:"Resources",href:"/Resources"},
+    {link:"Pricing",href:"/Pricing"}
+]
+---
+
+<header class="bg-(--darkBlue) px-[220px] ">
+    <div class="w-full flex justify-between items-center py-5">
+        <img src="/Logo.svg" alt="">
+        <div class=" flex items-center justify-between text-white text-[18px]">
+            <div class=" flex gap-12 items-center mr-15">
+                {
+                links.map((link)=>(
+                    <div class="link flex items-center gap-2.5">
+                        <a href={link.href}>{link.link}</a>
+                        <img src="/arrowDown.svg"/>
+                    </div>
+                ))
+                }
+            </div>
+            <div class=" flex justify-between w-[377px]">
+                <Button color="second" size="w-[126px] h-[60px] ">Login</Button>
+                <Button color="main" size="w-[227px] h-[60px]">Try Whitepace free <img src="/public/arrowRight.svg" alt=""></Button>
+            </div>
+        </div>
+    </div>
+</header>
