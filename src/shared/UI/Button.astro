@@ -1,0 +1,18 @@
+---
+const colorList = {
+  main: " bg-(--mainBlue) text-white ",
+  second: " bg-(--mainYellow) text-white ",
+  white: " bg-white border border-[#FFE492] text-(--blackBlue) "
+} as const;
+
+type Color = keyof typeof colorList;
+
+interface Props {
+  color: Color;
+  size: string;
+}
+const props = Astro.props as Props
+---
+    <a href="/login">
+        <div class={`w-18 h-8 text-[18px] flex justify-center items-center rounded-md  flex items-center gap-3 ` + colorList[props.color] + props.size}><slot /></div>
+    </a>

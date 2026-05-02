@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+:root{
+    --mainBlue:#4F9CF9;
+    --mainYellow:#FFE492;
+    --darkBlue:#043873;
+    --blackBlue:#212529;
+}
